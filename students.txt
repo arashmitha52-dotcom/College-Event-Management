@@ -1,0 +1,7 @@
+STUDENT REGISTRATION DETAILS
+
+1. Rahul - MCA001 - Technical Fest
+2. Priya - MCA002 - Cultural Fest
+3. Arjun - MCA003 - Sports Day
+4. Sneha - MCA004 - Technical Fest
+5. Kiran - MCA005 - Cultural Fest
