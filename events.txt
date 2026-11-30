@@ -1,0 +1,7 @@
+4. Science Exhibition
+   Date: 22-12-2026
+   Description: Exhibition of science projects.
+
+5. Workshop on AI
+   Date: 25-12-2026
+   Description: Practical workshop on Artificial Intelligence.
