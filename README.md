@@ -1,1 +1,1 @@
-# College Event Management System 
+Project Development Team: College MCA Students.
